@@ -1,0 +1,174 @@
+/* ==================================== */
+/* ESTILOS GLOBAIS                      */
+/* ==================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333; /* Cor padronizada para títulos */
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+p strong {
+    color: #555;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* ==================================== */
+/* ESTILOS DE CONTÊINERES               */
+/* ==================================== */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px;
+}
+
+/* Contêiner principal para o formulário de cadastro */
+.cadastra-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+}
+
+/* Contêiner para os blocos de formulário dos alunos (Boletim) */
+.boletim-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+/* Contêiner para cada bloco de formulário de aluno (Cadastro) */
+.aluno-form-wrapper {
+    background-color: #fff;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    flex: 1 1 250px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column; /* Deixa os campos um abaixo do outro */
+    gap: 10px;
+}
+
+/* Contêiner que organiza os blocos de formulário dos alunos lado a lado (Cadastro) */
+.aluno-form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* ==================================== */
+/* ESTILOS DE FORMULÁRIO                */
+/* ==================================== */
+
+form {
+    /* Centraliza os elementos filhos (o contêiner dos alunos e o botão) */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    padding: 0.75rem;
+    border: none;
+    background-color: #007BFF;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Estilo para o link "Voltar" */
+.botao-voltar {
+    display: block;
+    width: fit-content;
+    margin: 1.5rem auto 0 auto;
+    text-align: center;
+    color: #007BFF;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid #007BFF;
+    border-radius: 5px;
+}
+
+.botao-voltar:hover {
+    background-color: #007BFF;
+    color: white;
+}
+
+/* ==================================== */
+/* CLASSES DE APOIO                     */
+/* ==================================== */
+
+.color_red,
+.reprovado {
+    color: red;
+}
+
+.aprovado {
+    color: green;
+}
+
+.recuperacao {
+    color: orange;
+}
